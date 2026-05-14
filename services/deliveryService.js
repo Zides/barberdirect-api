@@ -1,8 +1,8 @@
 // VOSS Professional warehouse — update with exact coordinates
 const WAREHOUSE = {
-  lat: 32.7767,
-  lng: -96.7970,
-  address: 'Dallas, TX'
+  lat: 32.8635295,
+  lng: -96.9017512,
+  address: '2156 W Northwest Hwy Suite 300, Dallas, TX 75220'
 };
 
 const FREE_DELIVERY_MILES = 25;
